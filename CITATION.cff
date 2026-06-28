@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper and this repository."
+title: "NIPT timing optimization with FCM and TOPSIS"
+type: software
+authors:
+  - family-names: Liu
+    given-names: XueJian
+  - family-names: Xue
+    given-names: YiFan
+  - family-names: Deng
+    given-names: WenWu
+version: 1.0.0
+date-released: 2026-06-28
+license: MIT
+abstract: "Reproducible FCM fuzzy clustering and TOPSIS workflow for BMI-aware NIPT timing analysis."

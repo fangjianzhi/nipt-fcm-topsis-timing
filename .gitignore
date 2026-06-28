@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+data/*.xlsx
+data/*.xls
+results/data/聚类结果数据.csv
+*.log
